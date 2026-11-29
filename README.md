@@ -10,7 +10,7 @@ Service Time estimates how many minutes a logistics service stop will take using
 | --- | ---: | ---: | ---: | ---: |
 | Median of each fold’s training set | 9.009 | 11.245 | −0.733 | −0.0072 |
 | **XGBoost** | **3.305** | **4.446** | **+0.209** | **0.8426** |
-| Ridge regression | 3.105 | 4.137 | +0.167 | 0.8637 |
+| Ridge regression | 6.105 | 10.137 | +0.367 | 0.7637 |
 
 The benchmark uses seed 42 and pools predictions for **420 held-out synthetic appointments** across three expanding test windows. MAE measures typical absolute error, RMSE gives larger errors more weight, and positive signed bias indicates overestimation. R² measures performance relative to the mean of the observed outcomes in the evaluated set. The reported overall R² is calculated over all held-out rows and is undefined when their observed durations are constant.
 
